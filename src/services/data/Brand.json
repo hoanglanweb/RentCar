@@ -1,0 +1,42 @@
+[
+    {
+        "name": "VinFast",
+        "logo": "/logos/vinfast.png"
+    },
+    {
+        "name": "Mitsubishi",
+        "logo": "/logos/mitsubishi.png"
+    },
+    {
+        "name": "Toyota",
+        "logo": "/logos/toyota.png"
+    },
+    {
+        "name": "Hyundai",
+        "logo": "/logos/hyundai.png"
+    },
+    {
+        "name": "KIA",
+        "logo": "/logos/kia.png"
+    },
+    {
+        "name": "MG",
+        "logo": "/logos/mg.png"
+    },
+    {
+        "name": "Mazda",
+        "logo": "/logos/mazda.png"
+    },
+    {
+        "name": "Mercedes",
+        "logo": "/logos/honda.png"
+    },
+    {
+        "name": "BMW",
+        "logo": "/logos/honda.png"
+    },
+    {
+        "name": "Audi",
+        "logo": "/logos/honda.png"
+    }
+]

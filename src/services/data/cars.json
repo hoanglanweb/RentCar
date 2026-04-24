@@ -1,0 +1,476 @@
+[
+    {
+        "id": 1,
+        "name": "Mitsubishi Xpander 2025",
+        "brand": "Mitsubishi",
+        "model": "Xpander",
+        "year": 2025,
+        "region": "TP.HCM",
+        "description": "Mẫu MPV 7 chỗ rộng rãi, phù hợp cho gia đình và du lịch dài ngày, tiết kiệm nhiên liệu. Xe sở hữu không gian nội thất rộng rãi, hàng ghế linh hoạt, điều hòa mát sâu, vận hành ổn định và êm ái, đáp ứng tốt cả nhu cầu di chuyển trong phố lẫn đường dài.",
+        "location": {
+            "city": "TP.HCM",
+            "district": "Phú Nhuận",
+            "address": "123 Nguyễn Văn Trỗi"
+        },
+        "pricePerDay": 760000,
+        "originalPrice": 950000,
+        "discountPercent": 20,
+        "images": [
+            "/images/Mitsubish-Xpander-2025-1.jpg",
+            "/images/Mitsubish-Xpander-2025-2.webp",
+            "/images/Mitsubish-Xpander-2025-3.jpg",
+            "/images/Mitsubish-Xpander-2025-4.jpg"
+        ],
+        "specs": {
+            "seats": 7,
+            "transmission": "automatic",
+            "fuel": "gasoline",
+            "fuelConsumption": "6.5L/100km"
+        },
+        "features": [
+            "Bluetooth",
+            "Camera lùi",
+            "Cảm biến va chạm",
+            "GPS",
+            "Điều hòa tự động",
+            "Màn hình giải trí"
+        ],
+        "policies": {
+            "delivery": true,
+            "deliveryFee": 50000,
+            "availableTime": "07:00-22:00",
+            "deposit": 5000000,
+            "minDays": 1
+        },
+        "rating": 4.8,
+        "totalTrips": 120,
+        "isFlashSale": true,
+        "isLuxury": false,
+        "isAvailable": true
+    },
+    {
+        "id": 2,
+        "name": "Toyota Wigo 2023",
+        "brand": "Toyota",
+        "model": "Wigo",
+        "year": 2023,
+        "region": "Đà Nẵng",
+        "description": "Xe đô thị nhỏ gọn, dễ lái, phù hợp di chuyển trong thành phố và tiết kiệm chi phí.",
+        "location": {
+            "city": "TP.HCM",
+            "district": "Bình Thạnh",
+            "address": "456 Điện Biên Phủ"
+        },
+        "pricePerDay": 480000,
+        "originalPrice": 590000,
+        "discountPercent": 18,
+        "images": [
+            "/images/toyota-wigo-2023-1.jpg",
+            "/images/toyota-wigo-2023-2.jpg",
+            "/images/toyota-wigo-2023-3.jpg",
+            "/images/toyota-wigo-2023-4.jpg"
+        ],
+        "specs": {
+            "seats": 5,
+            "transmission": "automatic",
+            "fuel": "gasoline",
+            "fuelConsumption": "5.4L/100km"
+        },
+        "features": [
+            "Bluetooth",
+            "Camera lùi",
+            "Khóa thông minh",
+            "Cửa sổ chỉnh điện"
+        ],
+        "policies": {
+            "delivery": true,
+            "deliveryFee": 30000,
+            "availableTime": "07:00-22:00",
+            "deposit": 3000000,
+            "minDays": 1
+        },
+        "rating": 4.6,
+        "totalTrips": 85,
+        "isFlashSale": true,
+        "isLuxury": false,
+        "isAvailable": true
+    },
+    {
+        "id": 3,
+        "name": "MG5 2022",
+        "brand": "MG",
+        "model": "MG5",
+        "year": 2022,
+        "region": "Huế",
+        "description": "Sedan trẻ trung, thiết kế thể thao, phù hợp khách hàng trẻ yêu thích phong cách hiện đại.",
+        "location": {
+            "city": "TP.HCM",
+            "district": "Quận 10",
+            "address": "789 Lý Thường Kiệt"
+        },
+        "pricePerDay": 680000,
+        "originalPrice": 850000,
+        "discountPercent": 20,
+        "images": [
+            "/images/mg5-1.jpg",
+            "/images/mg5-2.jpg",
+            "/images/mg5-3.jpg",
+            "/images/mg5-4.jpg"
+        ],
+        "specs": {
+            "seats": 5,
+            "transmission": "automatic",
+            "fuel": "gasoline",
+            "fuelConsumption": "6.2L/100km"
+        },
+        "features": [
+            "Màn hình cảm ứng",
+            "Camera 360",
+            "Cruise Control",
+            "Cảnh báo lệch làn",
+            "Khởi động nút bấm"
+        ],
+        "policies": {
+            "delivery": false,
+            "deliveryFee": 0,
+            "availableTime": "08:00-20:00",
+            "deposit": 4000000,
+            "minDays": 2
+        },
+        "rating": 4.7,
+        "totalTrips": 60,
+        "isFlashSale": true,
+        "isLuxury": false,
+        "isAvailable": true
+    },
+    {
+        "id": 4,
+        "name": "Hyundai Accent 2024",
+        "brand": "Hyundai",
+        "model": "Accent",
+        "year": 2024,
+        "region": "Đà Lạt",
+        "description": "Sedan phổ thông tiết kiệm nhiên liệu, phù hợp chạy dịch vụ hoặc đi lại hằng ngày.",
+        "location": {
+            "city": "TP.HCM",
+            "district": "Gò Vấp",
+            "address": "12 Quang Trung"
+        },
+        "pricePerDay": 500000,
+        "originalPrice": 620000,
+        "discountPercent": 19,
+        "images": [
+            "/images/hyundai-1.jpg",
+            "/images/hyundai-2.jpg",
+            "/images/hyundai-3.jpg",
+            "/images/hyundai-4.jpg"
+        ],
+        "specs": {
+            "seats": 5,
+            "transmission": "automatic",
+            "fuel": "gasoline",
+            "fuelConsumption": "5.8L/100km"
+        },
+        "features": [
+            "Bluetooth",
+            "Camera lùi",
+            "Điều hòa tự động",
+            "Cảm biến áp suất lốp"
+        ],
+        "policies": {
+            "delivery": true,
+            "deliveryFee": 40000,
+            "availableTime": "07:00-22:00",
+            "deposit": 3000000,
+            "minDays": 1
+        },
+        "rating": 4.5,
+        "totalTrips": 70,
+        "isFlashSale": false,
+        "isLuxury": false,
+        "isAvailable": true
+    },
+    {
+        "id": 5,
+        "name": "Kia Seltos 2023",
+        "brand": "Kia",
+        "model": "Seltos",
+        "year": 2023,
+        "region": "Đà Nẵng",
+        "description": "SUV đô thị hiện đại, gầm cao, phù hợp đi phố lẫn đường dài, nội thất tiện nghi.",
+        "location": {
+            "city": "TP.HCM",
+            "district": "Thủ Đức",
+            "address": "88 Võ Văn Ngân"
+        },
+        "pricePerDay": 750000,
+        "originalPrice": 900000,
+        "discountPercent": 17,
+        "images": [
+            "/images/kia-1.jpg",
+            "/images/kia-2.jpg",
+            "/images/kia-3.jpg",
+            "/images/kia-4.webp"
+        ],
+        "specs": {
+            "seats": 5,
+            "transmission": "automatic",
+            "fuel": "gasoline",
+            "fuelConsumption": "6.8L/100km"
+        },
+        "features": [
+            "Camera 360",
+            "Cruise Control",
+            "Cảnh báo điểm mù",
+            "Sạc không dây"
+        ],
+        "policies": {
+            "delivery": true,
+            "deliveryFee": 60000,
+            "availableTime": "07:00-22:00",
+            "deposit": 5000000,
+            "minDays": 1
+        },
+        "rating": 4.7,
+        "totalTrips": 95,
+        "isFlashSale": true,
+        "isLuxury": false,
+        "isAvailable": true
+    },
+    {
+        "id": 6,
+        "name": "Mazda 3 2022",
+        "brand": "Mazda",
+        "model": "Mazda 3",
+        "year": 2022,
+        "region": "Huế",
+        "description": "Sedan cao cấp trong phân khúc, thiết kế sang trọng, vận hành mượt mà.",
+        "location": {
+            "city": "TP.HCM",
+            "district": "Quận 1",
+            "address": "22 Nguyễn Huệ"
+        },
+        "pricePerDay": 800000,
+        "originalPrice": 950000,
+        "discountPercent": 16,
+        "images": [
+            "/images/mazda-1.jpg",
+            "/images/mazda-2.webp",
+            "/images/mazda-3.webp",
+            "/images/mazda-4.jpg"
+        ],
+        "specs": {
+            "seats": 5,
+            "transmission": "automatic",
+            "fuel": "gasoline",
+            "fuelConsumption": "6.0L/100km"
+        },
+        "features": [
+            "HUD",
+            "Camera 360",
+            "Ghế da cao cấp",
+            "Hệ thống âm thanh Bose"
+        ],
+        "policies": {
+            "delivery": false,
+            "deliveryFee": 0,
+            "availableTime": "08:00-21:00",
+            "deposit": 5000000,
+            "minDays": 1
+        },
+        "rating": 4.8,
+        "totalTrips": 110,
+        "isFlashSale": false,
+        "isLuxury": false,
+        "isAvailable": true
+    },
+    {
+        "id": 7,
+        "name": "Ford Everest 2023",
+        "brand": "Ford",
+        "model": "Everest",
+        "year": 2023,
+        "region": "Đà Lạt",
+        "description": "SUV 7 chỗ mạnh mẽ, phù hợp địa hình đồi núi, đi phượt hoặc gia đình đông người.",
+        "location": {
+            "city": "TP.HCM",
+            "district": "Quận 7",
+            "address": "77 Nguyễn Thị Thập"
+        },
+        "pricePerDay": 1100000,
+        "originalPrice": 1300000,
+        "discountPercent": 15,
+        "images": [
+            "/images/ford-1.webp",
+            "/images/ford-2.png",
+            "/images/ford-3.jpg",
+            "/images/ford-4.jpg"
+        ],
+        "specs": {
+            "seats": 7,
+            "transmission": "automatic",
+            "fuel": "diesel",
+            "fuelConsumption": "7.8L/100km"
+        },
+        "features": [
+            "Camera 360",
+            "Cảnh báo điểm mù",
+            "Hỗ trợ đổ đèo",
+            "Khóa thông minh"
+        ],
+        "policies": {
+            "delivery": true,
+            "deliveryFee": 70000,
+            "availableTime": "06:00-22:00",
+            "deposit": 7000000,
+            "minDays": 2
+        },
+        "rating": 4.9,
+        "totalTrips": 130,
+        "isFlashSale": false,
+        "isLuxury": false,
+        "isAvailable": true
+    },
+    {
+        "id": 8,
+        "name": "Honda City 2024",
+        "brand": "Honda",
+        "model": "City",
+        "year": 2024,
+        "region": "TP.HCM",
+        "description": "Sedan tiết kiệm nhiên liệu, bền bỉ, phù hợp chạy dịch vụ hoặc đi lại hằng ngày.",
+        "location": {
+            "city": "TP.HCM",
+            "district": "Tân Bình",
+            "address": "55 Trường Sơn"
+        },
+        "pricePerDay": 600000,
+        "originalPrice": 750000,
+        "discountPercent": 20,
+        "images": [
+            "/images/honda-1.jpg",
+            "/images/honda-2.jpg",
+            "/images/honda-3.webp",
+            "/images/honda-4.jpg"
+        ],
+        "specs": {
+            "seats": 5,
+            "transmission": "automatic",
+            "fuel": "gasoline",
+            "fuelConsumption": "5.7L/100km"
+        },
+        "features": [
+            "Camera lùi",
+            "Bluetooth",
+            "Cruise Control",
+            "Cảm biến va chạm"
+        ],
+        "policies": {
+            "delivery": true,
+            "deliveryFee": 50000,
+            "availableTime": "07:00-22:00",
+            "deposit": 4000000,
+            "minDays": 1
+        },
+        "rating": 4.6,
+        "totalTrips": 90,
+        "isFlashSale": true,
+        "isLuxury": false,
+        "isAvailable": true
+    },
+    {
+        "id": 9,
+        "name": "VinFast VF8 2024",
+        "brand": "VinFast",
+        "model": "VF8",
+        "year": 2024,
+        "region": "Hà Nội",
+        "description": "SUV điện hiện đại, vận hành êm ái, công nghệ cao, thân thiện môi trường.",
+        "location": {
+            "city": "TP.HCM",
+            "district": "Quận 2",
+            "address": "99 Xa Lộ Hà Nội"
+        },
+        "pricePerDay": 1200000,
+        "originalPrice": 1400000,
+        "discountPercent": 14,
+        "images": [
+            "/images/vf8-1.jpg",
+            "/images/vf8-2.png",
+            "/images/vf8-3.png",
+            "/images/vf8-4.jpg"
+        ],
+        "specs": {
+            "seats": 5,
+            "transmission": "automatic",
+            "fuel": "electric",
+            "fuelConsumption": "18kWh/100km"
+        },
+        "features": [
+            "Tự lái cơ bản",
+            "Camera 360",
+            "Cảnh báo va chạm",
+            "Màn hình lớn trung tâm"
+        ],
+        "policies": {
+            "delivery": true,
+            "deliveryFee": 80000,
+            "availableTime": "07:00-22:00",
+            "deposit": 8000000,
+            "minDays": 1
+        },
+        "rating": 4.7,
+        "totalTrips": 50,
+        "isFlashSale": false,
+        "isLuxury": false,
+        "isAvailable": true
+    },
+    {
+        "id": 10,
+        "name": "Mercedes-Benz C300 AMG",
+        "brand": "Mercedes-Benz",
+        "model": "C300",
+        "year": 2023,
+        "region": "TP.HCM",
+        "description": "Sedan hạng sang với nội thất cao cấp, vận hành mạnh mẽ, phù hợp khách VIP.",
+        "location": {
+            "city": "TP.HCM",
+            "district": "Quận 1",
+            "address": "10 Lê Lợi"
+        },
+        "pricePerDay": 2500000,
+        "originalPrice": 3000000,
+        "discountPercent": 17,
+        "images": [
+            "/images/mer-1.webp",
+            "/images/mer-2.jpg",
+            "/images/mer-3.jpg",
+            "/images/mer-4.jpg"
+        ],
+        "specs": {
+            "seats": 5,
+            "transmission": "automatic",
+            "fuel": "gasoline",
+            "fuelConsumption": "7.2L/100km"
+        },
+        "features": [
+            "Nội thất da cao cấp",
+            "Camera 360",
+            "HUD",
+            "Massage ghế",
+            "Âm thanh Burmester"
+        ],
+        "policies": {
+            "delivery": true,
+            "deliveryFee": 100000,
+            "availableTime": "06:00-23:00",
+            "deposit": 20000000,
+            "minDays": 1
+        },
+        "rating": 5.0,
+        "totalTrips": 40,
+        "isFlashSale": false,
+        "isLuxury": true,
+        "isAvailable": true
+    }
+]

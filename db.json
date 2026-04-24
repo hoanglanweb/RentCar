@@ -1,0 +1,30 @@
+{
+  "users": [
+    {
+      "email": "longga8136@gmail.com",
+      "password": "123456789",
+      "id": "e2VOGCC6mHE"
+    },
+    {
+      "email": "nguyenhoanglan0311@gmail.com",
+      "password": "123456",
+      "id": "93BXYtA1Qos"
+    },
+    {
+      "email": "longga81236@gmail.com",
+      "password": "1111111231",
+      "id": "tm0y-uwDSZU"
+    },
+    {
+      "email": "nguyenhoanglan031s1@gmail.com",
+      "password": "1231231",
+      "id": "5Is90sJ1xPY"
+    },
+    {
+      "email": "longga136@gmail.com",
+      "password": "12356789",
+      "id": "s_h6DiCUcig"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
